@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Isle Grand Prix — 8-Kart Isometric Racer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+  <section id="title-panel" class="panel">
+    <h1>CINDER ISLE <span>GRAND PRIX</span></h1>
+    <p>8 karts &middot; 3 laps &middot; drift boost &middot; comeback items &middot; lava shortcut</p>
+  </section>
+
+  <section id="lap-panel" class="panel">
+    <div id="lap-line">LAP <strong id="lap-value">1/3</strong></div>
+    <div id="pos-line">POS <strong id="pos-value">5th</strong> <span id="time-value">0:00.0</span></div>
+    <canvas id="minimap" width="176" height="128"></canvas>
+  </section>
+
+  <section id="standings-panel" class="panel">
+    <h2>STANDINGS</h2>
+    <ol id="standings-list"></ol>
+  </section>
+
+  <section id="item-panel" class="panel">
+    <div id="item-slot"><span id="item-icon">?</span></div>
+    <div><strong id="item-name">NO ITEM</strong><small>SPACE / click to use</small></div>
+  </section>
+
+  <section id="speed-panel" class="panel">
+    <div id="speed-line"><strong id="speed-value">0</strong> km/h</div>
+    <div id="drift-label">DRIFT BOOST</div>
+    <div id="drift-meter"><div id="drift-fill"></div></div>
+  </section>
+
+  <section id="controls-strip" class="panel">
+    WASD / arrows drive &middot; SHIFT drift &middot; SPACE item &middot; hold mouse = gas, steer with pointer
+  </section>
+
+  <div id="banner"></div>
+  <button id="start-button" type="button">START RACE</button>
+
+  <section id="results-panel" class="panel hidden">
+    <h2 id="results-title">FINISH</h2>
+    <ol id="results-list"></ol>
+    <button id="again-button" type="button">RACE AGAIN</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

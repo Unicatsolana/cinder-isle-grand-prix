@@ -1,0 +1,46 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #101820; height: 100%; overflow: hidden; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#stage { position: relative; width: 1280px; height: 720px; margin: 0 auto; background: #17303a; }
+#game-canvas { display: block; width: 1280px; height: 720px; }
+.panel { position: absolute; background: rgba(10, 18, 28, 0.92); border: 2px solid rgba(255, 190, 90, 0.85); border-radius: 12px; color: #f4f7fa; padding: 10px 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.45); }
+#title-panel { top: 14px; left: 50%; transform: translateX(-50%); text-align: center; padding: 8px 26px 10px; }
+#title-panel h1 { font-size: 30px; letter-spacing: 2px; color: #ffd166; text-shadow: 2px 2px 0 #7a2d12; white-space: nowrap; }
+#title-panel h1 span { color: #7fe7dc; }
+#title-panel p { font-size: 13px; letter-spacing: 1px; color: #dbe9f2; margin-top: 2px; white-space: nowrap; }
+#lap-panel { top: 14px; left: 14px; width: 204px; }
+#lap-line { font-size: 22px; letter-spacing: 1px; }
+#lap-line strong { color: #ffd166; font-size: 28px; }
+#pos-line { font-size: 18px; margin: 2px 0 6px; }
+#pos-line strong { color: #7fe7dc; font-size: 24px; }
+#time-value { color: #b9cdd9; font-size: 15px; margin-left: 8px; }
+#minimap { display: block; background: #0d2733; border-radius: 8px; }
+#standings-panel { top: 14px; right: 14px; width: 196px; }
+#standings-panel h2 { font-size: 15px; letter-spacing: 2px; color: #ffd166; margin-bottom: 6px; }
+#standings-list { list-style: none; font-size: 15px; line-height: 1.5; }
+#standings-list li { display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+#standings-list .chip { width: 13px; height: 13px; border-radius: 3px; border: 1px solid #fff; flex: none; }
+#standings-list .me { color: #ffd166; font-weight: bold; }
+#standings-list .gap { margin-left: auto; color: #9fb8c7; font-size: 12px; }
+#item-panel { left: 14px; bottom: 14px; display: flex; align-items: center; gap: 12px; width: 232px; }
+#item-slot { width: 56px; height: 56px; border-radius: 10px; background: #22384a; border: 2px dashed #7fe7dc; display: flex; align-items: center; justify-content: center; font-size: 30px; flex: none; }
+#item-panel strong { display: block; font-size: 17px; color: #ffd166; }
+#item-panel small { color: #b9cdd9; font-size: 12px; }
+#speed-panel { right: 14px; bottom: 14px; width: 216px; text-align: right; }
+#speed-line { font-size: 17px; color: #b9cdd9; }
+#speed-line strong { font-size: 34px; color: #fff; }
+#drift-label { font-size: 12px; letter-spacing: 2px; color: #ffd166; margin: 4px 0 3px; }
+#drift-meter { height: 13px; background: #22384a; border-radius: 7px; overflow: hidden; border: 1px solid #46617a; }
+#drift-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #38b6ff, #ffd166, #ff6b35); }
+#controls-strip { left: 50%; transform: translateX(-50%); bottom: 14px; font-size: 14px; white-space: nowrap; padding: 9px 18px; }
+#banner { position: absolute; top: 38%; left: 50%; transform: translate(-50%, -50%); font-size: 84px; font-weight: bold; letter-spacing: 4px; color: #ffd166; text-shadow: 4px 4px 0 #7a2d12, 0 0 34px rgba(0,0,0,0.6); pointer-events: none; }
+#start-button { position: absolute; left: 50%; transform: translateX(-50%); bottom: 66px; font-size: 24px; font-weight: bold; letter-spacing: 2px; padding: 13px 42px; border-radius: 14px; border: 3px solid #fff2cc; background: linear-gradient(#ff9f43, #e85d1f); color: #fff; cursor: pointer; box-shadow: 0 8px 22px rgba(0,0,0,0.5); }
+#start-button:hover { filter: brightness(1.12); }
+#results-panel { top: 50%; left: 50%; transform: translate(-50%, -50%); width: 430px; text-align: center; padding: 22px 30px; }
+#results-panel h2 { font-size: 40px; color: #ffd166; letter-spacing: 3px; margin-bottom: 12px; }
+#results-list { list-style: none; text-align: left; font-size: 19px; line-height: 1.65; margin-bottom: 16px; }
+#results-list li { display: flex; gap: 9px; align-items: center; }
+#results-list .chip { width: 15px; height: 15px; border-radius: 4px; border: 1px solid #fff; }
+#results-list .me { color: #ffd166; font-weight: bold; }
+#results-list .rtime { margin-left: auto; color: #b9cdd9; }
+#again-button { font-size: 20px; font-weight: bold; padding: 11px 34px; border-radius: 12px; border: 3px solid #fff2cc; background: linear-gradient(#ff9f43, #e85d1f); color: #fff; cursor: pointer; }
+.hidden { display: none !important; }
